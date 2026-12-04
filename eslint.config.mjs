@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // スマホアプリ版（Expo）と、その書き出し
+    "native/**",
+    "dist-native/**",
   ]),
 ]);
 

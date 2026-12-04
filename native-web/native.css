@@ -1,0 +1,5 @@
+/* スマホアプリ版の入口用。ウェブ版と同じ見た目（app/globals.css）を使い、Tailwind に部品の場所を教える */
+@import "../app/globals.css";
+@source "../app";
+@source "../components";
+@source "../lib";
