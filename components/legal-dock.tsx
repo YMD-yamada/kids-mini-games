@@ -29,7 +29,7 @@ export function LegalDock() {
     <div className="mx-auto w-full max-w-2xl px-4 pb-6 sm:px-6">
       <details className="group text-center">
         <summary className="mx-auto inline-flex min-h-11 cursor-pointer list-none items-center gap-1 rounded-full px-4 text-xs font-bold text-slate-500">
-          🔒 おとなの方へ（ほご・やくそく・といあわせ・応援）
+          🔒 おとなの方へ（ほご・やくそく・といあわせ・応援・ご意見）
         </summary>
       <KidPanel variant="sky" className="mt-2 text-left">
         <KidText
@@ -75,6 +75,18 @@ export function LegalDock() {
             Ko-fi
           </a>{" "}
           から受け付けています。
+        </p>
+        <p className="mt-2 text-center text-[0.7rem] text-slate-500">
+          「こんなあそびがほしい」などのご意見は{" "}
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdj0JGplGE4e5N6ROmAaeojQZ1PVVADmL-7L0voqV3DED5pWA/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+          >
+            ご意見フォーム
+          </a>
+          （ログイン不要）へ。
         </p>
       </KidPanel>
       </details>
