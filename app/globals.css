@@ -104,6 +104,21 @@ body {
   }
 }
 
+.next-hand {
+  transform: translateX(-50%);
+  animation: next-hand 1.2s ease-in-out infinite;
+}
+
+@keyframes next-hand {
+  0%,
+  100% {
+    transform: translate(-50%, 0) rotate(-8deg);
+  }
+  50% {
+    transform: translate(-50%, 10px) rotate(-8deg);
+  }
+}
+
 .kid-pulse {
   animation: kid-pulse 1.3s ease-in-out infinite;
 }
@@ -124,7 +139,8 @@ body {
   .kid-pulse,
   .win-pop,
   .float-in,
-  .island-bob {
+  .island-bob,
+  .next-hand {
     animation: none;
   }
 }
