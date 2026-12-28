@@ -59,6 +59,7 @@ export function IslandMap() {
   const { isPicture, showAdultHints } = useReadingUI();
   const { narrate } = useNarration();
 
+  const nextId = ISLANDS.find((i) => isUnlocked(i.id) && stars[i.id] < 1)?.id;
   const height = ISLANDS.length * ROW_H + 70;
   const points = ISLANDS.map((_, i) => ({ x: i % 2 === 0 ? 30 : 70, y: i * ROW_H + 70 }));
   const path = points
@@ -94,7 +95,9 @@ export function IslandMap() {
       </span>
 
       <ul className="relative h-full">
+        {/* つぎに遊ぶ島を指でさして知らせる（文字が読めなくても分かる） */}
         {ISLANDS.map((island, index) => {
+          const isNext = island.id === nextId;
           const unlocked = isUnlocked(island.id);
           const starCount = stars[island.id];
           const left = index % 2 === 0;
@@ -144,6 +147,14 @@ export function IslandMap() {
                   >
                     <IslandArt id={island.id} emoji={island.emoji} locked={false} />
                     {label}
+                    {isNext ? (
+                      <span
+                        aria-hidden
+                        className="next-hand pointer-events-none absolute left-1/2 top-[44%] text-5xl drop-shadow"
+                      >
+                        👆
+                      </span>
+                    ) : null}
                   </Link>
                   <button
                     type="button"
