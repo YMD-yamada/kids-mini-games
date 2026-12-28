@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
 
+// 静的書き出し（Cloudflare Pages）でも作れるように
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "ぴょんのあそびじま",
